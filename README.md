@@ -8,6 +8,7 @@ Projeto-fonte para Unity **2022.3.20f1** (C#), com tema ecológico.
 ## Como abrir
 1. Extraia a pasta `EcoRunner_Unity` para um local simples (sem acentos no caminho, se possível).
 2. No Unity Hub, selecione **Add > Add project from disk** e escolha `EcoRunner_Unity`.
+**EXISTE O EXECUTAVEL NA PASTA BUILD**
 3. Aguarde a importação de assets e a compilação dos scripts.
 4. No menu superior do Editor, selecione **EcoRunner > Criar cena jogável**.
 5. Abra `Assets/Scenes/Fase1_Floresta.unity` e pressione Play.
